@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox prefHeight="600" prefWidth="800" spacing="10" style="-fx-background-color: #FCF7F2;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.ManageMemoryController">
+    <padding>
+        <Insets bottom="16" left="20" right="20" top="16" />
+    </padding>
+    <Label style="-fx-font-size: 28px; -fx-font-weight: BOLD; -fx-text-fill: #704264;" text="Manage Memory">
+      <font>
+         <Font size="28.0" />
+      </font></Label>
+    <Label style="-fx-font-weight: BOLD; -fx-text-fill: #704264;" text="Select a memory to edit or delete:">
+      <font>
+         <Font size="14.0" />
+      </font></Label>
+    <ListView fx:id="memoriesList" maxHeight="150" minHeight="150" prefHeight="150" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8; -fx-selection-bar: #EBC4D1;" />
+    <ScrollPane fitToWidth="true" style="-fx-background-color: transparent; -fx-border-color: #EBC4D1; -fx-border-radius: 8;" VBox.vgrow="ALWAYS">
+        <VBox spacing="8">
+            <padding>
+                <Insets bottom="8" left="8" right="8" top="8" />
+            </padding>
+            <Label style="-fx-font-weight: bold;" text="Title *" textFill="#704264">
+            <font>
+               <Font size="14.0" />
+            </font></Label>
+            <TextField fx:id="titleField" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8; -fx-font-size: 13px;" />
+            <Label style="-fx-font-weight: bold;" text="Description *" textFill="#704264">
+            <font>
+               <Font size="14.0" />
+            </font></Label>
+            <TextArea fx:id="descriptionArea" prefRowCount="3" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 13px;" wrapText="true" />
+            <Label style="-fx-font-weight: bold;" text="Category *" textFill="#704264">
+            <font>
+               <Font size="14.0" />
+            </font></Label>
+            <ComboBox fx:id="categoryBox" prefWidth="240" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8; -fx-selection-bar: #EBC4D1;" />
+            <HBox fx:id="singleDateRow" alignment="CENTER_LEFT" spacing="10">
+                <Label style="-fx-font-weight: bold;" text="Date *" textFill="#704264">
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+                <DatePicker fx:id="datePicker" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8;" />
+            </HBox>
+            <HBox fx:id="periodDateRow" alignment="CENTER_LEFT" managed="false" spacing="10" visible="false">
+                <Label text="Start date *" />
+                <DatePicker fx:id="startDatePicker" />
+                <Label text="End date *" />
+                <DatePicker fx:id="endDatePicker" />
+            </HBox>
+            <Label text="Location (optional)" textFill="#704264">
+            <font>
+               <Font size="13.0" />
+            </font></Label>
+            <TextField fx:id="locationField" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-font-size: 13px;" />
+            <Label text="Mood (optional)" textFill="#704264">
+            <font>
+               <Font size="13.0" />
+            </font></Label>
+            <TextField fx:id="moodField" style="-fx-border-radius: 8; -fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-font-size: 13px;" />
+            <Label text="Notes about people (optional)" textFill="#704264">
+            <font>
+               <Font size="13.0" />
+            </font></Label>
+            <TextArea fx:id="notesArea" prefRowCount="2" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-font-size: 13px;" wrapText="true" />
+            <HBox spacing="10">
+                <VBox spacing="5">
+                    <Label text="Song title (optional)" />
+                    <TextField fx:id="songTitleField" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-font-size: 13px;" />
+                </VBox>
+                <VBox spacing="5">
+                    <Label text="Song artist (optional)" />
+                    <TextField fx:id="songArtistField" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-font-size: 13px;" />
+                </VBox>
+            </HBox>
+            <Label text="Photos (optional)" textFill="#704264">
+            <font>
+               <Font size="13.0" />
+            </font></Label>
+            <ListView fx:id="photosList" maxHeight="85" minHeight="85" prefHeight="85" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8;" />
+            <HBox spacing="10">
+                <Button onAction="#onChoosePhoto" style="-fx-background-color: #EBC4D1; -fx-text-fill: #704264; -fx-background-radius: 8; -fx-font-weight: bold;" text="Choose photo" />
+                <Button onAction="#onRemovePhoto" style="-fx-background-color: #EBC4D1; -fx-border-color: transparent; -fx-background-radius: 8; -fx-font-weight: bold; -fx-text-fill: #704264;" text="Remove selected photo" />
+            </HBox>
+            <CheckBox fx:id="favoriteBox" style="-fx-text-fill: #704264; -fx-font-weight: bold; -fx-font-size: 13px;" text="Favorite" />
+            <VBox fx:id="associationSection" managed="false" spacing="6" visible="false">
+                <Label style="-fx-font-weight: bold;" text="Single-day memories in this period" />
+                <ListView fx:id="associatedList" maxHeight="100" minHeight="100" prefHeight="100" />
+                <HBox alignment="CENTER_LEFT" spacing="8">
+                    <ComboBox fx:id="singleDayBox" prefWidth="340" promptText="Choose a single-day memory" />
+                    <Button onAction="#onAssociate" text="Associate" />
+                    <Button onAction="#onDissociate" text="Remove association" />
+                </HBox>
+            </VBox>
+        </VBox>
+    </ScrollPane>
+    <Label fx:id="messageLabel" textFill="firebrick" wrapText="true" />
+    <HBox spacing="10">
+        <Button onAction="#onSave" style="-fx-background-color: #A35C78; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-background-radius: 8;" text="Save Changes" />
+        <Button onAction="#onDelete" style="-fx-background-color: #704264; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-background-radius: 8;" text="Delete Memory" />
+        <Button onAction="#onBack" style="-fx-background-color: #F6E1E7; -fx-text-fill: #704264; -fx-font-weight: BOLD; -fx-background-radius: 8;" text="Back" />
+    </HBox>
+</VBox>

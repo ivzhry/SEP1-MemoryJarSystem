@@ -1,0 +1,171 @@
+{
+  "name": "Anna",
+  "email": "anna@gmail.com",
+  "gender": "F",
+  "birthYear": 2005,
+  "memories": [
+    {
+      "date": {
+        "day": 15,
+        "month": 5,
+        "year": 2025
+      },
+      "title": "Birthday party",
+      "description": "Celebrating my birthday with friends",
+      "location": "Horsens",
+      "mood": "Happy",
+      "isFavorite": true,
+      "photos": [],
+      "category": {
+        "name": "Birthday"
+      },
+      "class-type": "SingleDayMemory"
+    },
+    {
+      "startDate": {
+        "day": 1,
+        "month": 7,
+        "year": 2025
+      },
+      "endDate": {
+        "day": 7,
+        "month": 7,
+        "year": 2025
+      },
+      "singleDayMemories": [
+        {
+          "date": {
+            "day": 3,
+            "month": 7,
+            "year": 2025
+          },
+          "title": "Beach day",
+          "description": "Swimming at the beach",
+          "isFavorite": false,
+          "photos": [],
+          "category": {
+            "name": "Vacation"
+          }
+        }
+      ],
+      "title": "Summer vacation",
+      "description": "Vacation with family",
+      "location": "Italy",
+      "isFavorite": false,
+      "photos": [
+        {
+          "fileName": "photos/5f0b9088-d871-4a80-8ca3-04ece46b0a1d-vacation.jpg"
+        },
+        {
+          "fileName": "photos/2c184a4f-db9d-499f-ab0b-4dc68a05dc56-beach.jpg"
+        }
+      ],
+      "song": {
+        "title": "Yellow",
+        "artist": "Coldplay"
+      },
+      "category": {
+        "name": "Vacation"
+      },
+      "class-type": "PeriodMemory"
+    },
+    {
+      "date": {
+        "day": 3,
+        "month": 7,
+        "year": 2025
+      },
+      "title": "Beach day",
+      "description": "Swimming at the beach",
+      "isFavorite": false,
+      "photos": [],
+      "category": {
+        "name": "Vacation"
+      },
+      "class-type": "SingleDayMemory"
+    },
+    {
+      "date": {
+        "day": 25,
+        "month": 12,
+        "year": 2025
+      },
+      "title": "Christmas dinner",
+      "description": "Celebrating Christmas with family",
+      "isFavorite": false,
+      "photos": [],
+      "category": {
+        "name": "Family/Friends"
+      },
+      "class-type": "SingleDayMemory"
+    },
+    {
+      "date": {
+        "day": 18,
+        "month": 8,
+        "year": 2025
+      },
+      "title": "First day at university",
+      "description": "Meeting my new classmates",
+      "isFavorite": false,
+      "photos": [],
+      "category": {
+        "name": "Meaningful Moments"
+      },
+      "class-type": "SingleDayMemory"
+    },
+    {
+      "date": {
+        "day": 15,
+        "month": 7,
+        "year": 2025
+      },
+      "title": "Summer concert",
+      "description": "Going to a concert with friends",
+      "isFavorite": false,
+      "photos": [],
+      "category": {
+        "name": "Events"
+      },
+      "class-type": "SingleDayMemory"
+    },
+    {
+      "date": {
+        "day": 7,
+        "month": 12,
+        "year": 2026
+      },
+      "title": "test 3",
+      "description": "123",
+      "isFavorite": false,
+      "photos": [
+        {
+          "fileName": "photos/1c566023-c682-4deb-a953-ec654c67ee35-IMG_7420.PNG"
+        }
+      ],
+      "category": {
+        "name": "Events"
+      },
+      "class-type": "SingleDayMemory"
+    },
+    {
+      "date": {
+        "day": 14,
+        "month": 12,
+        "year": 2026
+      },
+      "title": "test 4",
+      "description": "1",
+      "isFavorite": false,
+      "photos": [
+        {
+          "fileName": "photos/0c571f3e-93ce-41ae-83d0-18f2dbace9ec-IMG_7420.PNG"
+        }
+      ],
+      "category": {
+        "name": "Vacation"
+      },
+      "class-type": "SingleDayMemory"
+    }
+  ]
+}

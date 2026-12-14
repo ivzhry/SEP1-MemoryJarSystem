@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="600" prefWidth="800" spacing="12" style="-fx-background-color: #FCF7F2;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.RediscoverMemoryController">
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+    <Label style="-fx-font-size: 28px; -fx-font-weight: bold;" text="Rediscover Memory" textFill="#704264" />
+    <Button onAction="#onRandomMemory" style="-fx-background-color: #A35C78; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-background-radius: 8;" text="Surprise me with a random memory" />
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <Label style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #704264;" text="On this day:" />
+        <DatePicker fx:id="dayPicker" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-background-radius: 8;" />
+        <Button onAction="#onThisDay" style="-fx-background-color: #A35C78; -fx-font-weight: bold; -fx-text-fill: #FFFFFF; -fx-background-radius: 8;" text="Show past memories" />
+    </HBox>
+    <Label style="-fx-font-size: 13px; -fx-text-fill: #704264; -fx-font-style: italic;" text="On this day finds memories from previous years with the same day and month." wrapText="true" />
+    <Label fx:id="messageLabel" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #704264;" wrapText="true" />
+    <ListView fx:id="resultsList" minHeight="175" prefHeight="175" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8; -fx-selection-bar: #EBC4D1;" />
+    <TextArea fx:id="detailsArea" editable="false" promptText="Select a memory to see its details" style="-fx-background-color: #F6E1EF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8; -fx-font-size: 13px;" wrapText="true" VBox.vgrow="ALWAYS" />
+    <Button onAction="#onBack" style="-fx-background-color: #F6E1E7; -fx-text-fill: #704264; -fx-font-weight: bold; -fx-background-radius: 8;" text="Back" />
+</VBox>

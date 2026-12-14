@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="550.0" prefWidth="800.0" style="-fx-background-color: #FCF7F2;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.FindMemoryController">
+    <children>
+      <Label layoutX="25.0" layoutY="15.0" text="Find Memory" textFill="#704264">
+         <font>
+            <Font name="System Bold" size="28.0" />
+         </font>
+      </Label>
+      <Label layoutX="14.0" layoutY="67.0" text="Search by title:" textFill="#542e4d">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="titleSearchField" layoutX="159.0" layoutY="60.0" prefHeight="30.0" prefWidth="300.0" promptText="Enter memory title..." style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-border-radius: 8; -fx-background-radius: 8;">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </TextField>
+      <Button layoutX="505.0" layoutY="60.0" mnemonicParsing="false" onAction="#searchMemory" prefHeight="30.0" prefWidth="90.0" style="-fx-background-color: #A35C78; -fx-text-fill: white; -fx-background-radius: 8;" text="Search">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Button>
+      <Label layoutX="14.0" layoutY="107.0" text="Category" textFill="#542e4d">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="categoryFilterBox" layoutX="159.0" layoutY="100.0" prefHeight="30.0" prefWidth="300.0" promptText="All categories" style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8;" />
+      <Button layoutX="505.0" layoutY="100.0" mnemonicParsing="false" onAction="#filterMemories" prefHeight="30.0" prefWidth="90.0" style="-fx-background-color: #A35C78; -fx-text-fill: white; -fx-background-radius: 8;" text="Filter">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Button>
+      <Label layoutX="20.0" layoutY="175.0" text="Memories" textFill="#704264">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <ListView fx:id="resultsList" layoutX="20.0" layoutY="200.0" prefHeight="280.0" prefWidth="280.0" style="-fx-border-color: #EBC4D1; -fx-background-color: #FFFFFF; -fx-background-radius: 8; -fx-border-radius: 8; -fx-selection-bar: #EBC4D1;" />
+      <Label layoutX="320.0" layoutY="175.0" text="Memory Details" textFill="#704264">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="detailsArea" editable="false" layoutX="320.0" layoutY="200.0" prefHeight="280.0" prefWidth="460.0" promptText="Select a memory to view its details..." style="-fx-background-color: #FFFFFF; -fx-border-color: #EBC4D1; -fx-background-radius: 8; -fx-border-radius: 8;" wrapText="true">
+         <font>
+            <Font size="14.0" />
+         </font></TextArea>
+      <Label fx:id="messageLabel" layoutX="170.0" layoutY="140.0" textFill="RED">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Button layoutX="20.0" layoutY="540.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#goBack" prefHeight="30.0" prefWidth="60.0" style="-fx-background-color: #F6E1E7; -fx-text-fill: #542E4D; -fx-background-radius: 8;" text="Back">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Button>
+   </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</AnchorPane>

@@ -1,0 +1,198 @@
+/* General */
+
+main {
+    background-color: #FFF9F6;
+    color: #49343D;
+}
+
+.about,
+.domain,
+.users,
+.purpose,
+.explore {
+    width: 84%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+main h2 {
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* About Memory Jar */
+
+.about {
+    padding: 60px 0;
+}
+
+.about h1 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 600px;
+    font-size: 18px;
+}
+
+
+/* What do we collect? */
+
+.domain {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0;
+}
+
+.domain div {
+    flex: 1;
+}
+
+.domain img {
+    width: 45%;
+    height: auto;
+}
+
+
+/* Who is it for? */
+
+.users {
+    padding: 50px 0;
+}
+
+.users h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.user-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.user-card {
+    background-color: #F8E1E7;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.family {
+    background-color: #E8DFF2;
+}
+
+.user-card img {
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    margin: auto;
+}
+
+.user-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+
+/* Why do memories matter? */
+
+.purpose {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 0;
+}
+
+.purpose div {
+    flex: 1;
+}
+
+.purpose img {
+    width: 40%;
+    height: auto;
+}
+
+
+/* Every Memory Has a Story */
+
+.explore {
+    background-color: #E8DFF2;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+    border-radius: 15px;
+}
+
+.explore .button {
+    display: inline-block;
+    background-color: #A65D78;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.explore .button:hover {
+    background-color: #49343D;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 767px) {
+
+    .about,
+    .domain,
+    .users,
+    .purpose,
+    .explore {
+        width: 90%;
+    }
+
+    .about h1 {
+        font-size: 32px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+
+    main h2 {
+        font-size: 26px;
+    }
+
+    .domain,
+    .purpose {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .domain img,
+    .purpose img {
+        width: 75%;
+    }
+
+    .user-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about,
+    .domain,
+    .users,
+    .purpose {
+        padding: 20px 0;
+    }
+
+    .user-card {
+        padding: 20px;
+    }
+
+    .explore {
+        padding: 25px 20px;
+    }
+}

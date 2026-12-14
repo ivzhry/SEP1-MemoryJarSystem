@@ -1,0 +1,288 @@
+.collection,
+.memories,
+.preserve {
+    width: 84%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+main h2 {
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+/* Memory Collection */
+
+.collection {
+    padding: 60px 0;
+}
+
+.collection h1 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.collection p {
+    max-width: 600px;
+    font-size: 18px;
+}
+
+
+/* Explore the Collection */
+
+.memories {
+    padding: 40px 0;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #EBC4D1;
+    text-align: left;
+    padding: 18px;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid #EBC4D1;
+    vertical-align: top;
+}
+
+tbody tr:nth-child(4n+3) {
+    background-color: #F8E1E7;
+}
+
+
+/* Details button */
+
+.details-button {
+    background-color: #A65D78;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.details-button:hover {
+    background-color: #49343D;
+}
+
+
+/* Memory Details */
+
+.memory-details {
+    display: none;
+}
+
+.memory-details.open {
+    display: table-row;
+}
+
+.memory-details td {
+    background-color: #E8DFF2;
+    padding: 25px;
+}
+
+.memory-details h3 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.memory-details p {
+    margin: 8px 0;
+}
+
+.details-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+/* Why preserve memories? */
+
+.preserve {
+    background-color: #E8DFF2;
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.preserve p {
+    max-width: 650px;
+}
+/* Photos */
+
+.memory-details .details-heading {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.memory-photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.memory-photos img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* Associated Memories */
+
+.associated-memory {
+    background-color: #FFF9F6;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.associated-memory h4 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Responsive design */
+
+@media (max-width: 767px) {
+
+    .collection,
+    .memories,
+    .preserve {
+        width: 90%;
+    }
+
+    .collection,
+    .memories {
+        padding: 20px 0;
+    }
+
+    .collection h1 {
+        font-size: 32px;
+    }
+
+    .collection p {
+        font-size: 16px;
+    }
+
+    main h2 {
+        font-size: 26px;
+    }
+
+    .table-container {
+        overflow-x: visible;
+    }
+
+    table {
+        display: block;
+        min-width: 0;
+        background-color: transparent;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody {
+        display: block;
+    }
+
+    /* Memory cards */
+
+    .memory-row {
+        display: block;
+        background-color: #F8E1E7;
+        border-radius: 15px;
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    tbody tr:nth-child(4n+3) {
+        background-color: #E8DFF2;
+    }
+
+    .memory-row td {
+        display: block;
+        padding: 8px 0;
+        border: none;
+        overflow-wrap: anywhere;
+    }
+
+    .memory-row td::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+    }
+
+    .memory-row td:first-child {
+        font-family: 'Playfair Display', serif;
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .memory-row td:first-child::before,
+    .memory-row .button-cell::before {
+        content: none;
+    }
+
+    .details-button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* Memory details */
+
+    .memory-details {
+        width: 100%;
+    }
+
+    .memory-details.open {
+    display: block;
+    margin-top: 10px;
+    }
+
+    .memory-details td {
+        display: block;
+        width: 100%;
+        padding: 20px;
+        border: none;
+        border-radius: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .details-content {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .memory-photos img {
+        width: 100%;
+        height: auto;
+    }
+
+    .preserve {
+        padding: 25px;
+    }
+}
