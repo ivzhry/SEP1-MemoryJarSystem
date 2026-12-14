@@ -131,25 +131,6 @@
     },
     {
       "date": {
-        "day": 7,
-        "month": 12,
-        "year": 2026
-      },
-      "title": "test 3",
-      "description": "123",
-      "isFavorite": false,
-      "photos": [
-        {
-          "fileName": "photos/1c566023-c682-4deb-a953-ec654c67ee35-IMG_7420.PNG"
-        }
-      ],
-      "category": {
-        "name": "Events"
-      },
-      "class-type": "SingleDayMemory"
-    },
-    {
-      "date": {
         "day": 14,
         "month": 12,
         "year": 2026

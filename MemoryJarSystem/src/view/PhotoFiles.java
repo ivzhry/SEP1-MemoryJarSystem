@@ -15,7 +15,7 @@ import java.util.UUID;
 public final class PhotoFiles
 {
     private final Path websiteFolder = Path.of(
-            "/Users/oksanazhurybida/Desktop/memory jar project/MemoryJar - Website");
+            "/Users/oksanazhurybida/Desktop/SEP1-MemoryJarSystem/MemoryJar - Website");
 
     public PhotoFiles() {}
 

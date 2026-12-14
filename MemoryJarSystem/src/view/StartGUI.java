@@ -17,8 +17,10 @@ public class StartGUI extends Application
 
     @Override public void start(Stage primaryStage)
     {
-        String fileName = "/Users/oksanazhurybida/Desktop/memory jar project/MemoryJar - Website/data/memories.json";;
+        String fileName = "/Users/oksanazhurybida/Desktop/SEP1-MemoryJarSystem/MemoryJar - Website/data/memories.json";
+
         MemoryOwner owner = new SampleData().createSampleData();
+
         MemoryPersistence persistence = new JsonFileMemoryPersistence(fileName);
 
         MemoryModel newModel = new MemoryModelManager(owner, persistence);
